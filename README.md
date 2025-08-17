@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tomydp/tomydp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hola, soy Tomas Del Pino 👋  
+Desarrollador Backend | Laravel | PHP  
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Soy desarrollador backend especializado en **Laravel y PHP**, con experiencia en:  
+- Creación de **APIs seguras y escalables**  
+- Optimización de **bases de datos**  
+- Desarrollo de **aplicaciones de gestión**  
+- Uso de **metodologías ágiles** y buenas prácticas  
+
+Además, exploro el desarrollo **frontend** y la integración de tecnologías modernas para construir soluciones completas y eficientes.  
+
+---
+
+### 🛠️ Tecnologías que uso
+
+**Frontend:**  
+HTML, CSS, SCSS, TailwindCSS, JavaScript  
+
+**Backend:**  
+PHP, Laravel, Livewire, Next.js, .NET, Visual Basic  
+
+**Bases de datos:**  
+MySQL, SQL Server  
+
+**DevOps y Herramientas:**  
+Docker, Git, GitHub  
+
+**Sistemas Operativos:**  
+Linux, Windows  
+
+---
+
+### 📊 Estadísticas de Lenguajes
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tomydp&layout=compact&langs_count=8&theme=tokyonight)
+
+---
+
+### 📫 Contacto
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/tomas-del-pino-0234932a7/)  
+- 📧 tomydp96@gmail.com  
